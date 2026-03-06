@@ -1,0 +1,7 @@
+odds_api:
+  api_key: "PUT_YOUR_THE_ODDS_API_KEY_HERE"
+  regions: "uk,eu"
+  markets: "h2h"
+
+data:
+  default_dataset: "modelleme/merged_master_matched_bookmakers.xlsx"
